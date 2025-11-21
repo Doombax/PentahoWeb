@@ -1,0 +1,1104 @@
+/* Reset y Variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Paleta monocromática (grises) */
+  --primary-color: #0f1724; /* encabezados oscuros */
+  --secondary-color: #334155; /* gris medio */
+  --accent-color: #6b7280; /* acento neutro */
+  --success-color: #16a34a; /* solo para estados de éxito si se necesita */
+  --text-color: #0b1220; /* texto principal */
+  --text-light: #6b7280; /* texto secundario */
+  --bg-color: #f7f7f8; /* fondo claro neutro */
+  --white: #ffffff;
+  --border-color: rgba(15, 23, 42, 0.06);
+  --shadow: 0 6px 18px rgba(2, 6, 23, 0.06);
+  --shadow-hover: 0 10px 30px rgba(2, 6, 23, 0.09);
+  --transition: all 0.22s ease;
+}
+
+/* Estilos Generales */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  /* Fondo orgánico con gradientes radiales sutiles */
+  background-image: radial-gradient(
+      1200px 500px at -10% -20%,
+      rgba(101, 224, 43, 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 400px at 110% -10%,
+      rgba(224, 122, 95, 0.08),
+      transparent 60%
+    ),
+    radial-gradient(
+      1000px 500px at 50% 120%,
+      rgba(42, 59, 46, 0.06),
+      transparent 60%
+    );
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Navegación */
+.navbar {
+  background: linear-gradient(
+    180deg,
+    rgba(8, 10, 15, 0.96),
+    rgba(20, 23, 28, 0.96)
+  );
+  -webkit-backdrop-filter: saturate(105%) blur(6px);
+  backdrop-filter: saturate(105%) blur(6px);
+  color: var(--white);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Botón hamburguesa (oculto en escritorio, visible en móvil) */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  margin-left: 8px;
+}
+.nav-toggle .bar {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--white);
+  margin: 4px 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--white);
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-menu a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: var(--transition);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Hero Section */
+.hero {
+  background: radial-gradient(
+      1000px 500px at 10% 10%,
+      rgba(99, 102, 106, 0.03),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 400px at 90% 90%,
+      rgba(15, 23, 42, 0.12),
+      transparent 60%
+    ),
+    linear-gradient(135deg, #0b1220 0%, #1f2937 100%);
+  color: var(--white);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Botón principal en la hero */
+.hero-actions {
+  margin-top: 1.25rem;
+}
+.hero .hero-btn {
+  display: inline-block;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: var(--white);
+  padding: 0.85rem 1.25rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.hero .hero-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+.hero .hero-btn:active {
+  transform: translateY(-1px) scale(0.995);
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.animated-svg {
+  width: 100px;
+  height: 100px;
+}
+
+/* Contenido Principal */
+.main-content {
+  min-height: calc(100vh - 200px);
+  padding: 3rem 0;
+}
+
+.content-section {
+  margin-bottom: 3rem;
+}
+
+.content-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.6rem;
+  font-size: 1.9rem;
+  border-bottom: 2px solid rgba(15, 23, 42, 0.06);
+  padding-bottom: 0.6rem;
+}
+
+/* Tarjetas de Información */
+.info-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 1px solid var(--border-color);
+}
+
+.info-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+
+.info-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.info-card h4 {
+  color: var(--primary-color);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.info-card ul,
+.info-card ol {
+  margin-left: 2rem;
+  margin-top: 1rem;
+}
+
+.info-card li {
+  margin-bottom: 0.5rem;
+}
+
+.info-card.highlight {
+  background: linear-gradient(180deg, #0b1220 0%, #1f2937 100%);
+  color: var(--white);
+}
+
+.info-card.highlight h3,
+.info-card.highlight h4 {
+  color: var(--white);
+}
+
+/* Tarjetas de Ejercicios */
+.exercise-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.6rem;
+  margin-bottom: 1.6rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 1px solid var(--border-color);
+}
+
+.exercise-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.exercise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.exercise-header h2 {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+.badge {
+  background-color: var(--secondary-color);
+  color: var(--white);
+  padding: 0.3rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.exercise-content h3 {
+  color: var(--secondary-color);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Botones GitHub */
+.github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: var(--transition);
+  margin-top: 0.6rem;
+  font-weight: 600;
+}
+
+.github-btn:hover {
+  background: rgba(15, 23, 42, 0.03);
+  transform: translateY(-2px);
+}
+
+.github-btn.large {
+  padding: 0.85rem 1.3rem;
+}
+
+.github-note {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: var(--text-light);
+}
+
+/* Botón Drive */
+.drive-btn {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.03), transparent);
+  color: var(--primary-color);
+  margin-left: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+}
+
+.drive-btn:hover {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+/* Estilo específico para el span 'btndocu' dentro del header (documentación) */
+.btndocu {
+  display: inline-block;
+  background: rgba(15, 23, 42, 0.04);
+  color: var(--primary-color);
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  text-transform: none;
+}
+.btndocu:hover {
+  background: rgba(15, 23, 42, 0.08);
+}
+
+/* Sección de Gráficos */
+.chart-section {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+.chart-header {
+  margin-bottom: 1.5rem;
+}
+
+.chart-header h2 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  border: none;
+  padding: 0;
+  font-size: 1.5rem;
+}
+
+.chart-description {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.chart-container {
+  position: relative;
+  height: 400px;
+  margin: 2rem 0;
+  padding: 1rem;
+}
+
+.code-explanation {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--border-color);
+}
+
+.code-explanation h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.code-block {
+  margin-top: 1rem;
+}
+
+.code-block summary {
+  cursor: pointer;
+  padding: 0.5rem;
+  background-color: var(--bg-color);
+  border-radius: 5px;
+  font-weight: bold;
+  color: var(--secondary-color);
+}
+
+.code-block pre {
+  background-color: #2d2d2d;
+  color: #f8f8f2;
+  padding: 1rem;
+  border-radius: 5px;
+  overflow-x: auto;
+  margin-top: 0.5rem;
+}
+
+.code-block code {
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Sección de Créditos */
+.intro-text {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.team-section {
+  margin-bottom: 3rem;
+}
+
+.team-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  border-bottom: 3px solid var(--secondary-color);
+  padding-bottom: 0.5rem;
+}
+
+.member-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.member-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.member-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.member-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    var(--secondary-color),
+    var(--primary-color)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.member-info h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.3rem;
+  font-size: 1.5rem;
+}
+
+.member-role {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.member-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.member-contact h4,
+.member-contribution h4 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.member-contact ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+.member-contact li {
+  margin-bottom: 0.5rem;
+}
+
+.member-contact a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.member-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Referencias */
+.references-section {
+  margin-top: 3rem;
+}
+
+.references-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  border-bottom: 3px solid var(--secondary-color);
+  padding-bottom: 0.5rem;
+}
+
+.reference-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.reference-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.reference-card ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+.reference-card li {
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.reference-card li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--secondary-color);
+}
+
+.reference-card a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.reference-card a:hover {
+  text-decoration: underline;
+}
+
+.info-box {
+  background: linear-gradient(180deg, #fff, #fbfbfb);
+  border-left: 4px solid rgba(15, 23, 42, 0.06);
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin: 1.6rem 0;
+}
+
+.info-box h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.info-box ol,
+.info-box ul {
+  margin-left: 2rem;
+  margin-top: 0.5rem;
+}
+
+/* Footer */
+.footer {
+  background: transparent;
+  color: var(--text-light);
+  text-align: center;
+  padding: 1.2rem 0;
+  margin-top: 3rem;
+  border-top: 1px solid var(--border-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  /* Mostrar botón hamburguesa y ocultar menú por defecto en móviles */
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 64px; /* debajo de la navbar */
+    right: 20px;
+    background: rgba(255, 255, 255, 0.98);
+    color: var(--text-color);
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color);
+    z-index: 1100;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-menu a {
+    color: var(--text-color);
+    padding: 0.5rem 0.75rem;
+    display: block;
+    background: transparent;
+    border-radius: 6px;
+  }
+
+  .nav-menu a.active,
+  .nav-menu a:hover {
+    background: rgba(15, 23, 42, 0.04);
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .member-content {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-container {
+    height: 300px;
+  }
+
+  .exercise-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .content-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .info-card,
+  .exercise-card,
+  .chart-section {
+    padding: 1.5rem;
+  }
+
+  .chart-container {
+    height: auto;
+    aspect-ratio: 16/9;
+  }
+}
+
+/* Make images and media fluid */
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure chart container is responsive on wide screens too (fallback) */
+.chart-container {
+  max-width: 100%;
+}
+
+/* ==========================
+   Estilos del Carrusel
+   ========================== */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin: 2rem 0;
+  box-shadow: 0 8px 24px rgba(20, 30, 20, 0.08);
+  background: var(--white);
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  will-change: transform;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  user-select: none;
+}
+
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 30;
+  font-size: 1.4rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.carousel-btn:hover {
+  background: rgba(0, 0, 0, 0.6);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.carousel-btn.prev {
+  left: 16px;
+}
+.carousel-btn.next {
+  right: 16px;
+}
+
+.carousel-indicators {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+  z-index: 40;
+}
+
+.carousel-indicators button {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.6);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.carousel-indicators button[aria-selected="true"] {
+  background: var(--primary-color);
+  transform: scale(1.15);
+}
+
+/* Movil: reducir tamaño de botones */
+@media (max-width: 480px) {
+  .carousel-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+  .carousel-btn.prev {
+    left: 8px;
+  }
+  .carousel-btn.next {
+    right: 8px;
+  }
+}
+
+/* Ajustes para mostrar el carrusel detrás del contenido de la hero */
+.hero {
+  position: relative;
+  padding: 4rem 0;
+  min-height: 420px; /* altura mínima para que las imágenes se vean */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent; /* las imágenes vendrán del carrusel */
+}
+
+.hero .container {
+  position: relative;
+  z-index: 3; /* encima de las imágenes */
+  text-align: center;
+}
+
+.hero .subtitle,
+.hero h1 {
+  color: var(--white);
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero .carousel {
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  z-index: 1;
+  border-radius: 0; /* ocupar todo el ancho de la hero */
+  margin: 0;
+}
+
+.hero .carousel-track {
+  height: 100%;
+}
+
+.hero .carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Capa overlay para mejorar legibilidad del texto */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 10, 10, 0.35) 0%,
+    rgba(10, 10, 10, 0.45) 30%,
+    rgba(10, 10, 10, 0.55) 100%
+  );
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 300px;
+    padding: 2rem 0;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
+
+.btndocu {
+  font-size: 0.9rem;
+  color: var(--white);
+  text-decoration: none;
+}
+.hero .github-btn,
+.hero .drive-btn,
+.hero .btndocu {
+  color: var(--white) !important;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.55rem 0.9rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.hero .github-btn:hover,
+.hero .drive-btn:hover,
+.hero .btndocu:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+.drive-btn {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.03), transparent);
+  margin-left: 0.5rem;
+  color: var(--primary-color);
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+}
+
+/* ==========================
+   Estilos modernos para la sección de inicio
+   ========================== */
+#inicio {
+  background: var(--white);
+  padding: 2.25rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.04);
+  border: 1px solid var(--border-color);
+  display: block;
+  margin: 2rem 0;
+}
+
+#inicio h2 {
+  font-size: 1.6rem;
+  color: var(--text-color);
+  margin-bottom: 0.75rem;
+  position: relative;
+  padding-left: 56px;
+}
+
+#inicio h2::before {
+  content: "📊";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.8rem;
+}
+
+#inicio > p {
+  color: var(--text-light);
+  margin-bottom: 0.9rem;
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+#inicio h3 {
+  color: var(--primary-color);
+  margin-top: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+#inicio ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+#inicio ul li {
+  background: var(--white);
+  padding: 1rem 1rem 1rem 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.04);
+  /* remove left border for minimal look */
+  border-left: none;
+  color: var(--text-color);
+  font-size: 0.95rem;
+  position: relative;
+}
+
+#inicio ul li::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  background: var(--accent-color);
+  border-radius: 50%;
+}
+
+/* Allow carousel inside #inicio (we place it explicitly in index.html) */
+
+#inicio ul li strong {
+  color: var(--primary-color);
+}
+
+#inicio ul li:hover {
+  transform: translateY(-4px);
+  transition: transform 0.25s ease;
+}
+
+/* Asegurar que los elementos textuales ocupen la columna izquierda y la lista la derecha */
+#inicio > h2,
+#inicio > p,
+#inicio > h3 {
+  grid-column: 1 / 2;
+}
+
+#inicio > ul {
+  grid-column: 2 / 3;
+}
+
+/* layout for the cards section placed below the intro */
+.inicio-cards {
+  margin: 1.6rem auto 2rem auto;
+  max-width: 1200px;
+}
+.inicio-cards ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.inicio-cards ul li {
+  background: var(--white);
+  padding: 1.15rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+.inicio-cards ul li strong {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--primary-color);
+}
+
+@media (max-width: 900px) {
+  .inicio-cards ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  #inicio {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+  #inicio > h2,
+  #inicio > p,
+  #inicio > h3,
+  #inicio > ul {
+    grid-column: 1 / -1;
+  }
+  #inicio h2 {
+    padding-left: 44px;
+  }
+  #inicio h2::before {
+    left: 10px;
+    font-size: 1.6rem;
+  }
+}
+
+/* ==========================
+   Ajustes específicos de botones
+   ========================== */
+
+/* Botón 'Ver documentación' oscuro dentro de las tarjetas de ejercicios */
+.exercise-header .btndocu,
+.exercise-card .btndocu {
+  background: var(--primary-color) !important;
+  color: var(--white) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.exercise-header .btndocu:hover,
+.exercise-card .btndocu:hover {
+  background: rgba(11, 17, 32, 0.95) !important;
+  transform: translateY(-2px);
+}
+
+/* Botón blanco para 'Acceder al Repositorio Completo' dentro de la tarjeta destacada */
+.info-card.highlight .github-btn.large.drive-btn,
+.info-card.highlight .drive-btn.large,
+.info-card.highlight .github-btn.large {
+  background: var(--white) !important;
+  color: var(--primary-color) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: 0 10px 22px rgba(2, 6, 23, 0.06) !important;
+}
+.info-card.highlight .github-btn.large:hover,
+.info-card.highlight .drive-btn.large:hover {
+  background: #f3f4f6 !important;
+}

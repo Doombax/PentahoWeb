@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Realizados - Pentaho</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Pentaho BI</h1>
+            <button class="nav-toggle" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul id="main-nav" class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicios.html" class="active">Ejercicios</a></li>
+                <li><a href="visualizacion.html">Visualización</a></li>
+                <li><a href="creditos.html">Créditos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1>Ejercicios Prácticos Realizados</h1>
+                <p class="subtitle">Aplicación práctica de Pentaho en escenarios reales</p>
+            </div>
+            <div class="carousel" data-autoplay="true" data-interval="4500" aria-roledescription="carrusel de imágenes">
+                <div class="carousel-track">
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1018/1600/900" alt="Visualización de datos 1"></div>
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1025/1600/900" alt="Visualización de datos 2"></div>
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1035/1600/900" alt="Visualización de datos 3"></div>
+                </div>
+                <button class="carousel-btn prev" aria-label="Anterior">&#10094;</button>
+                <button class="carousel-btn next" aria-label="Siguiente">&#10095;</button>
+                <div class="carousel-indicators" role="tablist" aria-label="Indicadores del carrusel"></div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="intro-text">
+                    <p>
+                        A continuación se presentan los ejercicios prácticos realizados a lo largo del curso.
+                        Cada ejercicio incluye una descripción detallada, instrucciones, y enlaces a los recursos
+                        alojados en Google Drive.
+                    </p>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Ejercicio 1 - p1  </h2>
+                         <a href="https://docs.google.com/document/d/1UFXhFX6p2_ZIs1VJHuqdVwd4ErTVTstj/edit" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Fundamental</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            Una empresa de supermercados en Managua, Nicaragua necesita analizar sus ventas junto con
+                            los detalles de los productos que comercializa.
+                        </p>
+
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>Archivos CSV con datos de ventas</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Generar una tabla resumen que muestre: Total gastado por cada cliente y ciudad con mayor
+                                volumen de ventas.</li>
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1B9A3GAdIqkJZAO859ocJu3W26-aQLHaT" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> La carpeta contiene el schema XML, scripts SQL y documentación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 8</h2>
+                        <a href="https://docs.google.com/document/d/1ENE1SiIOAbPurXJItF3syTcvmBhGm6_L/edit" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            El objetivo es fusionar ventas con productos para calcular el total de venta por producto y fecha, y luego ampliar el análisis integrando clientes para obtener un resumen de gasto por cliente y la ciudad con mayor volumen de ventas, con preguntas de reflexión sobre los productos y clientes de mayor facturación.
+                        </p>
+
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>clientes.csv</li>
+                            <li>productos.csv</li>
+                            <li>ventas.csv</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Se espera mostrar en un CSV, En qué ciudad se vendió más café y qué cliente gastó más en ese producto?.</li>
+                           
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1LiAbkPeUKrdZ2mXMY7yifwSJgiM1Ocgp" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye definiciones de reportes, consultas MDX y capturas del dashboard.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 12</h2>
+                        <a href="https://drive.google.com/drive/folders/1CIpO1R1xBpm30UriYjHgh--P0OFRx1mo" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            simular un cubo OLAP usando solo Pentaho
+                            Data Integration (versión 8) y un archivo CSV, sin necesidad de bases de datos ni
+                            complementos de Pentaho, se hace la simulacion OLAP clave:
+                        </p>
+                       <p>✅Drill down</p>
+                       <p>✅Roll up</p> 
+                       <p>✅Slice</p>
+                       <p>✅Dice</p>  
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>ventas.csv</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>explicaciones del uso de cada operacion OLAP</li>
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1v9SR0DuprARBV7MuIJv937PIOKMTn3Hc" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 15</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            Construir un flujo ETL en Spoon que lea un fact (ventas) y 3 dimensiones (producto, cliente,
+                            tienda), haga joins entre ellos (sin BD) y genere agregados por año, mes y categoría de
+                            producto.
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>Archivos CSV con datos de ventas</li>
+                            <li>Configuración de base de datos</li>
+                            <li>Parámetros de configuración</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Salidas con Text file output con formato excel </li>
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 16</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            flujo ETL en Spoon que lea un fact (ventas) y 3 dimensiones (producto, cliente, tienda), haga joins entre ellos (sin BD) y genere agregados por año, mes y categoría de producto.
+
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>FactSales.csv</li>
+                            <li>DimProduct.csv</li>
+                            <li>DimCustomer.csv</li>
+                            <li>DimStore.csv</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Archivos CSV con ventas por año, por año-mes y por año + categoría, útiles para análisis de tendencias y desempeño por producto.</li>
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 19</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                            flujo ETL en Spoon que lea un fact (ventas) y 3 dimensiones (producto, cliente, tienda), haga joins entre ellos (sin BD) y genere agregados por año, mes y categoría de producto.
+
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>FactSales.csv</li>
+                            <li>DimProduct.csv</li>
+                            <li>DimCustomer.csv</li>
+                            <li>DimStore.csv</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Archivos CSV con ventas por año, por año-mes y por año + categoría, útiles para análisis de tendencias y desempeño por producto.</li>
+                        </ul>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 20</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                           Guía para poblar datos en una base de datos HSQLDB 
+                           local a partir de archivos CSV usando Spoon (Pentaho Data
+                            Integration) y luego te propone consultas y prácticas para 
+                            analizar ventas y dimensiones.
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>Archivos CSV con datos de (productos, store, date)</li>
+                            <li>Tabla de Hechos (sales_fact)</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Se espera que el conteo de filas insertadas coincida con las cifras de tus CSV</li>
+                            <li>En particular, para la tabla de hechos (sales_fact) se esperarán 20 filas insertadas, si ese es el tamaño del dataset de ventas.</li>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div> 
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 26</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                           Guía para poblar datos en una base de datos HSQLDB 
+                           local a partir de archivos CSV usando Spoon (Pentaho Data
+                            Integration) y luego te propone consultas y prácticas para 
+                            analizar ventas y dimensiones.
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>Archivos CSV con datos de (productos, store, date)</li>
+                            <li>Tabla de Hechos (sales_fact)</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Se espera que el conteo de filas insertadas coincida con las cifras de tus CSV</li>
+                            <li>En particular, para la tabla de hechos (sales_fact) se esperarán 20 filas insertadas, si ese es el tamaño del dataset de ventas.</li>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div> 
+
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h2>Recurso educativo 30</h2>
+                        <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span class="btndocu">Ver documentación</span>
+                            </a>
+                        <span class="badge">Avanzado</span>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>¿Qué hace el ejercicio?</h3>
+                        <p>
+                           Guía para poblar datos en una base de datos HSQLDB 
+                           local a partir de archivos CSV usando Spoon (Pentaho Data
+                            Integration) y luego te propone consultas y prácticas para 
+                            analizar ventas y dimensiones.
+                        </p>
+                        <h3>Entradas:</h3>
+                        <ul>
+                            <li>Archivos CSV con datos de (productos, store, date)</li>
+                            <li>Tabla de Hechos (sales_fact)</li>
+                        </ul>
+
+                        <h3>Salidas esperadas:</h3>
+                        <ul>
+                            <li>Se espera que el conteo de filas insertadas coincida con las cifras de tus CSV</li>
+                            <li>En particular, para la tabla de hechos (sales_fact) se esperarán 20 filas insertadas, si ese es el tamaño del dataset de ventas.</li>
+
+                        <div class="github-link">
+                            <a href="https://drive.google.com/drive/folders/1QOKiY9AQ9cyD8v45n6rIgP8NeYPZRX5r" class="github-btn drive-btn" target="_blank">
+                                <span>Ver ejercicio</span>
+                            </a>
+                            <p class="github-note">
+                                <strong>Nota:</strong> Incluye job principal, transformaciones y scripts de automatización.
+                            </p>
+                        </div>
+                    </div>
+                </div> 
+
+                
+                <div class="info-box">
+                    <h3>Como Utilizar los Recursos</h3>
+                    <ol>
+                        <li><strong>Accede directamente:</strong> Haz clic en "Ver en Drive" para abrir la carpeta.</li>
+                        <li><strong>Descarga o visualiza:</strong> Todos los archivos están listos para usar.</li>
+                        <li><strong>Pentaho requerido:</strong> Asegúrate de tener Pentaho Data Integration instalado.</li>
+                    </ol>
+                </div>
+
+                <div class="info-card highlight">
+                    <h3>Repositorio Principal</h3>
+                    <p>
+                        Todos los ejercicios están organizados en carpetas dentro de Google Drive.
+                    </p>
+                    <a href="https://drive.google.com/drive/folders/1h3ktxgxPgtHgxmCLM3mXrjpHDPnCm_PU?hl=es-419" class="github-btn large drive-btn" target="_blank">
+                        <span>Acceder al Repositorio Completo</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyecto Pentaho - Bases de Datos Analítica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

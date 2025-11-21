@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualización de Resultados - Pentaho</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Pentaho BI</h1>
+            <button class="nav-toggle" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul id="main-nav" class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicios.html">Ejercicios</a></li>
+                <li><a href="visualizacion.html" class="active">Visualización</a></li>
+                <li><a href="creditos.html">Créditos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1>Visualización de Resultados Gráficos</h1>
+                <p class="subtitle">Presentación interactiva de resultados analíticos</p>
+            </div>
+            <div class="carousel" data-autoplay="true" data-interval="4500" aria-roledescription="carrusel de imágenes">
+                <div class="carousel-track">
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1018/1600/900" alt="Visualización de datos 1"></div>
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1025/1600/900" alt="Visualización de datos 2"></div>
+                    <div class="carousel-slide"><img src="https://picsum.photos/id/1035/1600/900" alt="Visualización de datos 3"></div>
+                </div>
+                <button class="carousel-btn prev" aria-label="Anterior">&#10094;</button>
+                <button class="carousel-btn next" aria-label="Siguiente">&#10095;</button>
+                <div class="carousel-indicators" role="tablist" aria-label="Indicadores del carrusel"></div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="intro-text">
+                    <p>
+                        Esta sección presenta gráficos generados a partir de los ejercicios realizados con Pentaho. 
+                        Los gráficos se han implementado utilizando HTML, CSS y JavaScript para demostrar la capacidad 
+                        de presentar resultados analíticos de manera visual e interactiva.
+                    </p>
+                </div>
+
+                <!-- Gráfico 1: Ventas por Producto -->
+                <div class="chart-section">
+                    <div class="chart-header">
+                        <h2>Ventas por Producto</h2>
+                        <p class="chart-description">
+                            Este gráfico muestra las ventas totales por producto, generado a partir del análisis del cubo OLAP.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <img class="chart-image" src="imagenesGraficos.js/ventas%20por%20productos.png" alt="Ventas por Producto">
+                    </div>
+                    <div class="code-explanation">
+                        <h3>Explicación Técnica</h3>
+                        <p>
+                            Este gráfico de barras utiliza Chart.js para visualizar los datos. Los datos se obtienen de 
+                            consultas MDX ejecutadas sobre el cubo OLAP de Pentaho y se presentan en formato JSON.
+                        </p>
+
+                        <a href="https://github.com/Doombax/graficos/tree/master/Ventas%20por%20productoss" class="github-btn drive-btn" target="_blank">
+                                <span>Ver codigo</span>
+                            </a>
+                       
+                    </div>
+                </div>
+
+
+                 <!-- Gráfico 2: Ventas por Mes -->
+                <div class="chart-section">
+                    <div class="chart-header">
+                        <h2>Ventas por Mes</h2>
+                        <p class="chart-description">
+                            Este gráfico muestra las ventas totales por mes, generado a partir del análisis del cubo OLAP.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <img class="chart-image" src="imagenesGraficos.js/ventas por mes.png" alt="Ventas por Producto">
+                    </div>
+                    <div class="code-explanation">
+                        <h3>Explicación Técnica</h3>
+                        <p>
+                            Este gráfico de barras utiliza Chart.js para visualizar los datos. Los datos se obtienen de 
+                            consultas MDX ejecutadas sobre el cubo OLAP de Pentaho y se presentan en formato JSON.
+                        </p>
+
+                        <a href="https://github.com/Doombax/graficos/tree/master/Ventas%20por%20mes" class="github-btn drive-btn" target="_blank">
+                                <span>Ver codigo</span>
+                            </a>
+                       
+                    </div>
+                </div>
+
+              
+                        </details>
+                    </div>
+                </div>
+
+
+                   <!-- Gráfico 3: Ventas por trimestre -->
+                <div class="chart-section">
+                    <div class="chart-header">
+                        <h2>Ventas por Trimestre</h2>
+                        <p class="chart-description">
+                            Este gráfico muestra las ventas por trimestre, generado a partir del análisis del cubo OLAP.
+                        </p>
+                    </div>
+                    <div class="chart-container">
+                        <img class="chart-image" src="imagenesGraficos.js/ventas por trimestre.png" alt="Ventas por Producto">
+                    </div>
+                    <div class="code-explanation">
+                        <h3>Explicación Técnica</h3>
+                        <p>
+                            Este gráfico de barras utiliza Chart.js para visualizar los datos. Los datos se obtienen de 
+                            consultas MDX ejecutadas sobre el cubo OLAP de Pentaho y se presentan en formato JSON.
+                        </p>
+
+                        <a href="https://github.com/Doombax/graficos/tree/master/Ventas%20por%20trimestre" class="github-btn drive-btn" target="_blank">
+                                <span>Ver codigo</span>
+                            </a>
+                       
+                    </div>
+                </div>
+
+              
+                        </details>
+                    </div>
+                </div>
+
+                <div class="info-card highlight">
+                    <h3>Integración con Pentaho</h3>
+                    <p>
+                        Estos gráficos demuestran cómo los resultados obtenidos de Pentaho (ya sea desde cubos OLAP, 
+                        reportes o transformaciones ETL) pueden ser integrados en aplicaciones web personalizadas para 
+                        crear experiencias de visualización interactivas y modernas.
+                    </p>
+                    <p>
+                        <strong>Flujo de datos típico:</strong>
+                    </p>
+                    <ol>
+                        <li>Pentaho ejecuta consultas MDX o transformaciones ETL</li>
+                        <li>Los resultados se exportan en formato JSON o CSV</li>
+                        <li>JavaScript carga los datos en el navegador</li>
+                        <li>Chart.js (u otra biblioteca) renderiza los gráficos interactivos</li>
+                    </ol>
+                </div>
+
+                <div class="info-box">
+                    <h3>📊 Bibliotecas de Visualización Utilizadas</h3>
+                    <ul>
+                        <li><strong>Chart.js:</strong> Biblioteca JavaScript de código abierto para crear gráficos interactivos</li>
+                        <li><strong>HTML5 Canvas:</strong> Elemento HTML utilizado como superficie de dibujo para los gráficos</li>
+                        <li><strong>CSS3:</strong> Para el diseño responsivo y el estilo visual de los gráficos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyecto Pentaho - Bases de Datos Analítica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    
+    <script>
+        // Script para previsualizar imágenes subidas en cada sección de gráfico
+        document.addEventListener('DOMContentLoaded', function() {
+            const mappings = [
+                { input: 'upload-salesByProductChart', preview: 'preview-salesByProductChart' },
+                { input: 'upload-monthlyTrendChart', preview: 'preview-monthlyTrendChart' },
+                { input: 'upload-regionalDistributionChart', preview: 'preview-regionalDistributionChart' },
+                { input: 'upload-yearComparisonChart', preview: 'preview-yearComparisonChart' }
+            ];
+
+            mappings.forEach(({ input, preview }) => {
+                const fileInput = document.getElementById(input);
+                const img = document.getElementById(preview);
+                if (!fileInput || !img) return;
+
+                fileInput.addEventListener('change', function(e) {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) {
+                        img.src = '';
+                        img.style.display = 'none';
+                        return;
+                    }
+                    const reader = new FileReader();
+                    reader.onload = function(ev) {
+                        img.src = ev.target.result;
+                        img.style.display = 'block';
+                    };
+                    reader.readAsDataURL(file);
+                });
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
